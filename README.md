@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Jaycob!<br><br>Learning Full-Stack Development @Codecademy<br><br>I'm currently working on:<br>- HTML <br>- CSS<br>- JavaScript<br>
+Hi, I'm Jaycob!<br><br>Learning Full-Stack Development<br><br>I'm currently working on:<br>- HTML <br>- CSS<br>- JavaScript<br>
 
 
 ## 🌐 Socials:
